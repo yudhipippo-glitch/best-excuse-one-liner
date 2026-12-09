@@ -9,7 +9,7 @@ Entry for the make.fun bounty **Best Excuse Wins**
 
 ## The entry
 
-> I missed the deadline because my laptop chose that exact hour to update, restart, and update again — it has never been that punctual about anything else.
+> I missed the deadline because my laptop chose that exact hour to update, restart, and update again.
 
 One original one-liner about the best excuse for missing a deadline, written to `/output/entry.txt`.
 
